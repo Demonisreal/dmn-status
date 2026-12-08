@@ -147,4 +147,4 @@ Sicherheitslücken bitte nicht als öffentliches Issue melden, sondern wie in
 
 ## Lizenz
 
-Alle Rechte vorbehalten, siehe [LICENSE](LICENSE).
+MIT, siehe [LICENSE](LICENSE). Beiträge sind willkommen.
